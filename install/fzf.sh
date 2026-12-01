@@ -1,7 +1,7 @@
 #!/bin/bash
 
-URL='https://github.com/junegunn/fzf/releases/download/v0.62.0/fzf-0.62.0-linux_amd64.tar.gz'
-SHA='https://github.com/junegunn/fzf/releases/download/v0.62.0/fzf_0.62.0_checksums.txt'
+URL='https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz'
+SHA='https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_checksums.txt'
 
 ################################################################################
 
